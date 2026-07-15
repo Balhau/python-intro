@@ -8,6 +8,13 @@ Run me:
     python3 examples/files/read_write_text.py
 
 This script writes into a temporary directory and cleans up after itself.
+
+Further reading:
+    - Reading & writing files: https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files
+    - open():                  https://docs.python.org/3/library/functions.html#open
+    - Text/binary I/O (io):    https://docs.python.org/3/library/io.html
+    - The with statement:      https://docs.python.org/3/reference/compound_stmts.html#the-with-statement
+    - tempfile:                https://docs.python.org/3/library/tempfile.html
 """
 
 import tempfile

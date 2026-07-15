@@ -7,6 +7,12 @@ os.path.
 
 Run me:
     python3 examples/files/pathlib_example.py
+
+Further reading:
+    - pathlib:            https://docs.python.org/3/library/pathlib.html
+    - Basic use guide:    https://docs.python.org/3/library/pathlib.html#basic-use
+    - os.path (older API): https://docs.python.org/3/library/os.path.html
+    - PEP 428 (pathlib):  https://peps.python.org/pep-0428/
 """
 
 import tempfile

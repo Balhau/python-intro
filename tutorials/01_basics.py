@@ -3,6 +3,13 @@
 
 Run me:
     python3 tutorials/01_basics.py
+
+Further reading:
+    - An informal intro (numbers, strings): https://docs.python.org/3/tutorial/introduction.html
+    - Built-in types:                        https://docs.python.org/3/library/stdtypes.html
+    - print():                               https://docs.python.org/3/library/functions.html#print
+    - input():                               https://docs.python.org/3/library/functions.html#input
+    - int()/float()/str() and friends:       https://docs.python.org/3/library/functions.html
 """
 
 

@@ -6,6 +6,12 @@ reach for constantly.
 
 Run me:
     python3 examples/data_structures/lists.py
+
+Further reading:
+    - More on lists:   https://docs.python.org/3/tutorial/datastructures.html#more-on-lists
+    - list type:       https://docs.python.org/3/library/stdtypes.html#lists
+    - Sorting HOWTO:   https://docs.python.org/3/howto/sorting.html
+    - map/filter:      https://docs.python.org/3/library/functions.html#map
 """
 
 

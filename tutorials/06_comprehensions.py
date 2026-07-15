@@ -3,6 +3,13 @@
 
 Run me:
     python3 tutorials/06_comprehensions.py
+
+Further reading:
+    - List comprehensions:       https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions
+    - Nested comprehensions:     https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions
+    - Generator expressions:     https://docs.python.org/3/reference/expressions.html#generator-expressions
+    - yield / generators:        https://docs.python.org/3/reference/expressions.html#yield-expressions
+    - Functional HOWTO:          https://docs.python.org/3/howto/functional.html
 """
 
 

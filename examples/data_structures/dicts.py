@@ -6,6 +6,12 @@ counters, caches, configuration, grouping.
 
 Run me:
     python3 examples/data_structures/dicts.py
+
+Further reading:
+    - Dictionaries tutorial: https://docs.python.org/3/tutorial/datastructures.html#dictionaries
+    - dict type & methods:   https://docs.python.org/3/library/stdtypes.html#mapping-types-dict
+    - defaultdict:           https://docs.python.org/3/library/collections.html#collections.defaultdict
+    - dict.setdefault:       https://docs.python.org/3/library/stdtypes.html#dict.setdefault
 """
 
 from collections import defaultdict

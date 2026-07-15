@@ -9,6 +9,12 @@ keys (they're hashable, unlike lists).
 
 Run me:
     python3 examples/data_structures/sets_and_tuples.py
+
+Further reading:
+    - Sets tutorial:       https://docs.python.org/3/tutorial/datastructures.html#sets
+    - set / frozenset:     https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset
+    - Tuples & sequences:  https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences
+    - tuple type:          https://docs.python.org/3/library/stdtypes.html#tuples
 """
 
 

@@ -15,6 +15,11 @@ converts between Python objects and JSON text.
 
 Run me:
     python3 examples/files/json_example.py
+
+Further reading:
+    - json module:        https://docs.python.org/3/library/json.html
+    - dump/load & dumps/loads: https://docs.python.org/3/library/json.html#basic-usage
+    - The JSON format:    https://www.json.org/
 """
 
 import json

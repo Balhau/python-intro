@@ -3,6 +3,12 @@
 
 Run me:
     python3 tutorials/05_strings.py
+
+Further reading:
+    - str type & methods:        https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str
+    - Format specification:      https://docs.python.org/3/library/string.html#format-specification-mini-language
+    - f-strings (lexical ref):   https://docs.python.org/3/reference/lexical_analysis.html#f-strings
+    - Fancier output formatting: https://docs.python.org/3/tutorial/inputoutput.html#fancier-output-formatting
 """
 
 

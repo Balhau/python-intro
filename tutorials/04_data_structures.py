@@ -5,6 +5,12 @@ Run me:
     python3 tutorials/04_data_structures.py
 
 For deeper, task-focused examples, see examples/data_structures/.
+
+Further reading:
+    - Data structures tutorial: https://docs.python.org/3/tutorial/datastructures.html
+    - Lists, tuples, ranges:    https://docs.python.org/3/library/stdtypes.html#sequence-types-list-tuple-range
+    - Dicts (mapping type):     https://docs.python.org/3/library/stdtypes.html#mapping-types-dict
+    - Sets:                     https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset
 """
 
 

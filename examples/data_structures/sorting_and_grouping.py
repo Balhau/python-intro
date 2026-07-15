@@ -7,6 +7,12 @@ when wrangling rows from a CSV, an API, or a database.
 
 Run me:
     python3 examples/data_structures/sorting_and_grouping.py
+
+Further reading:
+    - Sorting HOWTO (key, reverse): https://docs.python.org/3/howto/sorting.html
+    - itertools.groupby:            https://docs.python.org/3/library/itertools.html#itertools.groupby
+    - defaultdict:                  https://docs.python.org/3/library/collections.html#collections.defaultdict
+    - operator.itemgetter:          https://docs.python.org/3/library/operator.html#operator.itemgetter
 """
 
 from collections import defaultdict

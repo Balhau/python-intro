@@ -3,6 +3,13 @@
 
 Run me:
     python3 tutorials/07_classes.py
+
+Further reading:
+    - Classes tutorial:      https://docs.python.org/3/tutorial/classes.html
+    - dataclasses:           https://docs.python.org/3/library/dataclasses.html
+    - Special methods (dunder): https://docs.python.org/3/reference/datamodel.html#special-method-names
+    - __repr__ vs __str__:   https://docs.python.org/3/reference/datamodel.html#object.__repr__
+    - PEP 557 (dataclasses): https://peps.python.org/pep-0557/
 """
 
 from dataclasses import dataclass, field

@@ -6,6 +6,13 @@ shorter and clearer than rolling your own.
 
 Run me:
     python3 examples/data_structures/collections_module.py
+
+Further reading:
+    - collections module: https://docs.python.org/3/library/collections.html
+    - Counter:            https://docs.python.org/3/library/collections.html#collections.Counter
+    - defaultdict:        https://docs.python.org/3/library/collections.html#collections.defaultdict
+    - deque:              https://docs.python.org/3/library/collections.html#collections.deque
+    - namedtuple:         https://docs.python.org/3/library/collections.html#collections.namedtuple
 """
 
 from collections import Counter, defaultdict, deque, namedtuple

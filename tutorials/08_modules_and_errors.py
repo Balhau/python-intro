@@ -3,6 +3,16 @@
 
 Run me:
     python3 tutorials/08_modules_and_errors.py
+
+Further reading:
+    - Modules tutorial:      https://docs.python.org/3/tutorial/modules.html
+    - Errors and exceptions: https://docs.python.org/3/tutorial/errors.html
+    - Built-in exceptions:   https://docs.python.org/3/library/exceptions.html
+    - The standard library:  https://docs.python.org/3/library/index.html
+    - math / random / statistics:
+        https://docs.python.org/3/library/math.html
+        https://docs.python.org/3/library/random.html
+        https://docs.python.org/3/library/statistics.html
 """
 
 # --- Importing from the standard library ----------------------------------

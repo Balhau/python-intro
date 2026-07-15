@@ -3,6 +3,14 @@
 
 Run me:
     python3 tutorials/02_control_flow.py
+
+Further reading:
+    - Control flow tutorial:      https://docs.python.org/3/tutorial/controlflow.html
+    - if statement reference:     https://docs.python.org/3/reference/compound_stmts.html#the-if-statement
+    - range():                    https://docs.python.org/3/library/functions.html#func-range
+    - enumerate():                https://docs.python.org/3/library/functions.html#enumerate
+    - match statements:           https://docs.python.org/3/tutorial/controlflow.html#match-statements
+    - PEP 634 (pattern matching): https://peps.python.org/pep-0634/
 """
 
 

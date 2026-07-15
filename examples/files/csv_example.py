@@ -6,6 +6,12 @@ CSV (comma-separated values) is the lingua franca of tabular data. The stdlib
 
 Run me:
     python3 examples/files/csv_example.py
+
+Further reading:
+    - csv module:      https://docs.python.org/3/library/csv.html
+    - DictReader:      https://docs.python.org/3/library/csv.html#csv.DictReader
+    - DictWriter:      https://docs.python.org/3/library/csv.html#csv.DictWriter
+    - Dialects/format: https://docs.python.org/3/library/csv.html#dialects-and-formatting-parameters
 """
 
 import csv

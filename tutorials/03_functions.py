@@ -3,6 +3,13 @@
 
 Run me:
     python3 tutorials/03_functions.py
+
+Further reading:
+    - Defining functions:          https://docs.python.org/3/tutorial/controlflow.html#defining-functions
+    - Default args, *args/**kwargs: https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions
+    - Lambdas:                     https://docs.python.org/3/reference/expressions.html#lambda
+    - Type hints (typing):         https://docs.python.org/3/library/typing.html
+    - PEP 8 style guide:           https://peps.python.org/pep-0008/
 """
 
 
